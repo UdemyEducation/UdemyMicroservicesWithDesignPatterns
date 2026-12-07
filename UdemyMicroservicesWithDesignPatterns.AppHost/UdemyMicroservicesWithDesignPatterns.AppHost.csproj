@@ -16,4 +16,8 @@
       <ProjectReference Include="..\Stock.API\Stock.API.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <PackageReference Include="Aspire.Hosting.SqlServer" Version="13.5.3" />
+    </ItemGroup>
+
 </Project>
